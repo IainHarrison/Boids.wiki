@@ -7,3 +7,6 @@ There are 3 widely agreed upon rules for the boids algorithm
  3.	**Boids will try to match their velocity to neighbouring boids**
 
 Boids are an Artificial intelligence designed to mimic nature, the Technique used to do this can be split up into three main components Cohesion, Alignment and Separation.
+
+**Cohesion**
+Cohesion is used to satisfy the first of the three rules “Boids try to travel to the centre of mass of neighbouring boids” this is done by taking the current position of the boid and checking how many other boids are in its range, then computing the average position of the boids in range and moving towards that computed area. 
