@@ -59,5 +59,6 @@ The University of Stanford uploaded a project diagram page (Stanford, edu) on Bo
 ### **Comparing amount of boids to framerate**
 
 each boid is a fish model with 710 Triangles https://sketchfab.com/3d-models/low-poly-fish-372cf57211e2429bb53e9863fc603596 has a max velocity of  6 units, a boid Cohesion radius of 5 units, a boid Alignment radius of 6 units, a boid Separation radius of 0.3 units and a Repulsion of one unit. The framerate is captured after all boids have flocked together into one flock as that is when the framerate is at its lowest. And an average is taken of 2 minutes of observation. 
+![](https://github.com/IainHarrison/Boids/blob/master/Images/BoidAmountToFPS.png)
 
 
