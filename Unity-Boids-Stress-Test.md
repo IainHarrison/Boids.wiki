@@ -23,4 +23,4 @@ Alignments purpose is to handle the third rule “Boids will try to match their 
 **Separation**
 
 Separation covers the second rule of boids “boids keep a small distance away from other objects including but not limited to other boids” separation checks what boids are within its range then compute the distance away from all of the boids and apply repulsion if needed. 
-(https://github.com/IainHarrison/Boids/blob/master/Images/Separation.png)
+![](https://github.com/IainHarrison/Boids/blob/master/Images/Separation.png)
