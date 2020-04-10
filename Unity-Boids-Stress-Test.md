@@ -11,7 +11,8 @@ Boids are an Artificial intelligence designed to mimic nature, the Technique use
 
 **Cohesion**
 
-Cohesion is used to satisfy the first of the three rules “Boids try to travel to the centre of mass of neighbouring boids” this is done by taking the current position of the boid and checking how many other boids are in its range, then computing the average position of the boids in range and moving towards that computed area. ![](https://github.com/IainHarrison/Boids/blob/master/Images/Cohesion.png)
+Cohesion is used to satisfy the first of the three rules “Boids try to travel to the centre of mass of neighbouring boids” this is done by taking the current position of the boid and checking how many other boids are in its range, then computing the average position of the boids in range and moving towards that computed area. 
+![](https://github.com/IainHarrison/Boids/blob/master/Images/Cohesion.png)
 
 
 **Alignment**
