@@ -38,13 +38,21 @@ The University of Stanford uploaded a project diagram page (Stanford, edu) on Bo
 
 
 •	Craig Reynolds the original creature of the Boids algorithm 
+
 http://www.red3d.com/cwr/
+
 •	Half-Life – Boid AI Flocking Behaviour
+
 https://www.youtube.com/watch?v=ucPLCf05VrI
+
 •	University of Stanford edu Boids
+
 https://cs.stanford.edu/people/eroberts/courses/soco/projects/2008-09/modeling-natural-systems/boids.html
+
 •	Vergenent conrad Parker – boids
+
 http://www.vergenet.net/~conrad/boids/
+
 
 
 
