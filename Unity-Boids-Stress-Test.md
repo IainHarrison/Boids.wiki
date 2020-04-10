@@ -17,8 +17,7 @@ Cohesion is used to satisfy the first of the three rules “Boids try to travel 
 **Alignment**
 
 Alignments purpose is to handle the third rule “Boids will try to match their velocity to neighbouring boids” just like Cohesion alignment starts be getting all the other boids in its range the then it gets all of those boids velocity’s and adds them to an average, this average is then divided by the amount of boids in range to return the target velocity.
-(https://github.com/IainHarrison/Boids/blob/master/Images/Alignment.png)
-
+![](https://github.com/IainHarrison/Boids/blob/master/Images/Alignment.png)
 
 **Separation**
 
