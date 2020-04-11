@@ -70,5 +70,7 @@ on one extreme at 30 boids we reach an FPS of 163 which is to fast for most moni
 looking at the current code structure the boids would request information from each other boid in the scene before checking if they were within range adding all of these boids to a list, this functionality was called each frame and therefore costing the system heavily after a few iterations I have made it so the the boids get all needed information on the application start.
 I will be testing the effects of this change on the FPS in addition i would also like to know how much the fish model with 710 Triangles https://sketchfab.com/3d-models/low-poly-fish-372cf57211e2429bb53e9863fc603596 has on the FPS so i will compare it to a basic unity cube.
 
+![](https://github.com/IainHarrison/Boids/blob/master/Images/BoidAmountToFPS_ModelChart.png)
+
 
 
