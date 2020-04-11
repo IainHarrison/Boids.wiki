@@ -80,9 +80,7 @@ Like before the data will be collected from an avarage FPS after all boids have 
 ### **Analysis**
 
 The chart shows the impact on the framerate that the boids have now that things are being handled on startup and compares the difference that the 3D model of the fish has, the optimal amount of boids I can now have in the application at any given time has increased from 70 to 120 boids whilst maintaining a stable framerate above 60FPS although it is relatively close to 60FPS at 64FPS with the fish model and 66FPS with the box so to be safe the amount of boid could be lowered to 110 so that the application will run smoothly.
-
 For the updated extremes we can once again see the application running above 160FPS with 30 boids or less but at the grater extreme of 130 boids the application now runs about 30FPS faster then it did before the modifications were made.
-
 Data analysis, when looking at the data I can see that the greatest impact the 3D model of the fish had was at the midpoint of around 80 boids in the scene this would be due to the fact that the FPS drop after this point would more so be because of the calculations the boids must make with the other boids in there range being a grater amount then they were at the lower boid count, although there is still a noticeable difference in FPS towards the Low and High extremes the difference is less.
 
 
