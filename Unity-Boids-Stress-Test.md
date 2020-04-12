@@ -63,6 +63,7 @@ each boid is a fish model with 710 Triangles https://sketchfab.com/3d-models/low
 ![](https://github.com/IainHarrison/Boids/blob/master/Images/BoidAmountToFPS.png)
 
 The chart shows the impact that the amount of boids can have on the Frame-rate of the application.
+
 ![](https://github.com/IainHarrison/Boids/blob/master/Images/InUnity%20ScreenShot.png)
 ### Analysis
 the chart show the curvature of the amount of boids to FPS starting from 30 boids on screen to 130, the optimal FPS would be 60 or more so with the current way the boids are setup the optimal amount of boids would be around 70, you could add more but you risk doping below 60FPS.
