@@ -67,7 +67,7 @@ The chart shows the impact that the amount of boids can have on the Frame-rate o
 the chart show the curvature of the amount of boids to FPS starting from 30 boids on screen to 130, the optimal FPS would be 60 or more so with the current way the boids are setup the optimal amount of boids would be around 70, you could add more but you risk doping below 60FPS.
 on one extreme at 30 boids we reach an FPS of 163 which is to fast for most monitors to visualise how ever this is still better then the other extreme shown on the graph of 130 boids which only ran at on average 20FPS visually this was quite unappealing to watch however i still would like to reach a higher amount of boids then 70 at an FPS of over 60.
 
-### Improvments 
+### Improvments
 looking at the current code structure the boids would request information from each other boid in the scene before checking if they were within range adding all of these boids to a list, this functionality was called each frame and therefore costing the system heavily after a few iterations I have made it so the the boids get all needed information on the application start.
 I will be testing the effects of this change on the FPS in addition i would also like to know how much the fish model with 710 Triangles https://sketchfab.com/3d-models/low-poly-fish-372cf57211e2429bb53e9863fc603596 has on the FPS so i will compare it to a basic unity cube.
 
