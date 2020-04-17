@@ -1,6 +1,6 @@
 ![](https://github.com/IainHarrison/Boids/blob/master/Images/Opening%20Image.png)
 ## Brief Description
-Boids is a type of algorithm which models flocking behaviour that can commonly me seen in nature, the most common example being birds and fish.
+Boids is a type of algorithm which models flocking behaviour that can commonly be seen in nature, the most common example being birds and fish.
 There are 3 widely agreed upon rules for the boids algorithm 
  1.	**Boids try to travel to the centre of mass of neighbouring boids**
  2.	**Boids keep a small distance away from other objects including but not limited to other boids**
@@ -15,17 +15,17 @@ Cohesion is used to satisfy the first of the three rules “Boids try to travel 
 
 ![](https://github.com/IainHarrison/Boids/blob/master/Images/Cohesion.png)
 
-
-### **Alignment**
-
-Alignments purpose is to handle the third rule “Boids will try to match their velocity to neighbouring boids” just like Cohesion alignment starts be getting all the other boids in its range the then it gets all of those boids velocity’s and adds them to an average, this average is then divided by the amount of boids in range to return the target velocity.
-![](https://github.com/IainHarrison/Boids/blob/master/Images/Alignment.png)
-
 ### **Separation**
 
 Separation covers the second rule of boids “boids keep a small distance away from other objects including but not limited to other boids” separation checks what boids are within its range then compute the distance away from all of the boids and apply repulsion if needed. 
 
 ![](https://github.com/IainHarrison/Boids/blob/master/Images/Separation.png)
+
+
+### **Alignment**
+
+Alignments purpose is to handle the third rule “Boids will try to match their velocity to neighbouring boids” just like Cohesion alignment starts be getting all the other boids in its range the then it gets all of those boids velocity’s and adds them to an average, this average is then divided by the amount of boids in range to return the target velocity.
+![](https://github.com/IainHarrison/Boids/blob/master/Images/Alignment.png)
 
 ### **Evaluation Proposal**
 Implement boids into a unity project and test the optimal amount of boids I can have in the scene whilst having a good stable framerate, and what parameters the boids should have to improve upon the framerate.
